@@ -10,22 +10,43 @@ Permadeath PvE semi open world tactics rpg. Broad build mechanics to promote lar
 
 ## Game World Fiction
 A collection of various sized islands, traversed between easily via boat. Different clusters of islands will house different factions. Regions will also have different main power systems (with some overlap areas). 
-The two main points of geo-political conflict come from the civil war in the larger south eastern empire. And the grafters of the north east.
-These are not the only (antagonizing) forces in the world, but they are the main ones I will focus on for the project.
+
 
 ## Monetization
 This is largely undecided for now
-As more mechanics come in, pathways for monetization may show themselves.
-For now an upfront cost seems good enough, especially since most servers (I may host some official ones) will be user hosted.
+Perhaps as development goes on I will find avenues for which I would want to monetize stuff. I don't really like games that are overly monetized and think and upfront cost is the best way to go about to gain money from the projects creation without siphoning funds from potential players. 
+For now an upfront cost seems good. 
 
 ## Platforms, Tech, Scope
 PC, 3D, Godot
 
-Realistically 4 to 5 years to make with one person (with a few extra month for design)
-With more people the could go down though
+Currently planning on using Godot as it has some tools that should help this project come along easier.
 
-An early gameplay loop prototype would only take 6ish months 
-(I've build a tactics rpg in 3 before)
+Realistically 5 to 6 years to make with one person (with a few extra months for initial design) With more people the could go down though
+
+NOTE: Biggest bottleneck is going to be asset creation, and filling out the content once the base is created.
+While I know I am able to create all the assets myself, for filling out the world I should look into asking around for some friends who are interested in game design and code up some tools to allow them to iterate on their ideas easily. 
+^^^ If done poorly, this only adds production time. BUT if I can get one of my friends (perhaps Jacob or Mateo) who actually has a work ethic and 
+
+
+An early gameplay loop prototype should only take 6ish months and would consist of:
+	2 or 3 sample 3D environments with varying heights for testing
+	Basic Character Movement (no climbing, dashing, etc yet)
+	Passive and Active Abilities
+	Classes (contains small skill tree of active and passive abilities)
+	Weapons (each weapon can carry its own active and passives)
+	Equipment (can also carry its own actives and passives though
+			   usually just stat bonuses)
+	Consumables
+	Status Effects
+	Battles
+	Free Roam -> Battle grid solver
+		This will actually not be needed if we end up going with the Crystal Project style of using cubes to build the environment this will be much simpler, if needed at all.
+	Enemies
+	NPC's (and a dialogue systems)
+	Chests
+	Currency
+	Shops
 
 ## Core Loops
 

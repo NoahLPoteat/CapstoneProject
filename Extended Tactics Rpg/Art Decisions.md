@@ -1,23 +1,15 @@
-
 I need to decide if the open world aspect will be grid map, or freely built with the tilemap adhering itself to the world
 
 I believe the second option will be best for the final product but the first would be easier to make something in general
 
-Would is build however I wish, I want to study the deepwoken environment design for this. The large flat walls would make the verticality I wish for easier to reach (although not a requirement for the final project)
+Further I need to decide if I want the units to be 3d or 2d sprites.
+	3D has the bonus of allowing me to reuse the skeleton of one unit for others and lets me iterate quicker. But the con of potentially looking clunky and out of place if done poorly
+	2D has the bonus of typically having a crisper, consistent, look that will match the environment better. But the con of requiring me to redraw each animation for each new sprite which takes far more time than 3D. (there are practices to make this easier though)
 
-Theoretical process
-One combat initiation
-Define a combat radius at progenation point
-Rune a downward facing raycast loop in a sphere of that radius
-Clamp all those rays to fit a grid, where each tile has a height and an A* 3d generated for it (tiles need to be on the ground)
-Also check if the tile has anything its colliding with (such as a tree or something of the sort) and although not important at first if there is something in the way, ensure that thing blocking cant be a tile itself
+I am leaning towards starting out with 3D and trying my hand at 2D once the base of the project is created.
+I think for style I would prefer 2D, but if the time difference is too great (even after optimizing my workflow) then I will settle for 3D.
 
-^^ UPDATE
 
-Instead of a sphere, we use a circle or another shape planar to the x y axis and send it upward
+### Colors
 
-When the ray goes down, we document all terrain, form the grid with clamp and run it all into an A* 3D
-We then go from progenation point and clean up the A* 3D and get rid of all the points that cant be reached in the battle
-
-This should allow us to use a non tile based terrain with a tile based combat system.
-Now I just have to see if it looks good
+For the color palette I will have a consistent ~48 color palette that sticks throughout the game. With each region having its own color palette that it adds on top of the base one to make it feel unique. The size of these addon palettes is unknown, along with the size of the base palette. Currently the concept art I've done has just been full spectrum so I'll see what colors show up a lot throughout it to decide. Though the base will mostly be environment colors for building the world.

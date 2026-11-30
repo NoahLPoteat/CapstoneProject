@@ -1,4 +1,3 @@
-
 an isometric / 2d world to explore with permadeath tactics combat. Broad and abstract build mechanics to promote large diversity between characters and units.
 
 Explorable world with many secrets to uncover and rare items to unlock.
