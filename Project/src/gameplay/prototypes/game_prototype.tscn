@@ -1,4 +1,4 @@
-[gd_scene load_steps=74 format=3 uid="uid://vyvnt6xkcn2d"]
+[gd_scene load_steps=75 format=3 uid="uid://vyvnt6xkcn2d"]
 
 [ext_resource type="Script" uid="uid://dsqrh11elmfx5" path="res://src/gameplay/prototypes/game.gd" id="1_4dq4k"]
 [ext_resource type="Script" uid="uid://cyfqqttarqlg6" path="res://src/gameplay/prototypes/battle_screen_controller.gd" id="2_wyd14"]
@@ -39,6 +39,7 @@
 [ext_resource type="PackedScene" uid="uid://def0gbs0hdjko" path="res://src/gameplay/battle_maps/testmap.tscn" id="26_h14kp"]
 [ext_resource type="PackedScene" uid="uid://b5dhjfy7248iw" path="res://src/gameplay/battle_maps/test_map2.tscn" id="27_bhsri"]
 [ext_resource type="PackedScene" uid="uid://dn7vyqasmstml" path="res://src/gameplay/battle_maps/test_map3.tscn" id="28_nkpx2"]
+[ext_resource type="PackedScene" uid="uid://dsv74gencybjb" path="res://src/gameplay/units/AllyUnits/wizard_unit.tscn" id="37_4st3s"]
 [ext_resource type="Texture2D" uid="uid://c2vj080bdahqk" path="res://assets/art/ui/main_menu/MainMenuPrototype_bg_static.png" id="38_crujp"]
 [ext_resource type="Script" uid="uid://glo57owjjvir" path="res://src/gameplay/prototypes/title_screen.gd" id="38_nc4bc"]
 [ext_resource type="PackedScene" uid="uid://d0sg2upwfn1u6" path="res://src/gameplay/battle_maps/test_map4.tscn" id="38_wj6xv"]
@@ -46,9 +47,9 @@
 [ext_resource type="Texture2D" uid="uid://ch7jq5bvor7gj" path="res://assets/art/ui/main_menu/MainMenuPrototype_mountain_static.png" id="39_nc4bc"]
 [ext_resource type="PackedScene" uid="uid://bwog2wthfwvbx" path="res://src/gameplay/battle_maps/test_map6.tscn" id="40_4st3s"]
 [ext_resource type="Texture2D" uid="uid://bs4qrhb5dgwfa" path="res://assets/art/ui/main_menu/MainMenuPrototype_title_static.png" id="40_14ahm"]
+[ext_resource type="PackedScene" uid="uid://5t2ebmq7olk8" path="res://src/gameplay/units/AllyUnits/cleric_unit.tscn" id="40_tao0g"]
 [ext_resource type="Texture2D" uid="uid://biod3mwqdlytg" path="res://assets/art/ui/main_menu/MainMenuPrototype_options_temp.png" id="41_50fdx"]
 [ext_resource type="PackedScene" uid="uid://dn268d75ufro7" path="res://src/gameplay/battle_maps/test_map7.tscn" id="41_tao0g"]
-[ext_resource type="Texture2D" uid="uid://d1jaeeb1n0j4e" path="res://assets/art/ui/main_menu/MainMenuPrototype_border_static.png" id="42_fgkta"]
 [ext_resource type="Texture2D" uid="uid://b7iyucgcgl4pm" path="res://assets/art/ui/main_menu/MainMenuPrototype_back_button.png" id="43_14ahm"]
 [ext_resource type="Script" uid="uid://r8nxqd8w40hh" path="res://src/gameplay/autoloads/audio_handler.gd" id="47_50fdx"]
 
@@ -656,6 +657,7 @@ post_maps = [NodePath("../MapNode2")]
 position = Vector2(132, 82)
 linked_battle_map = ExtResource("27_bhsri")
 post_maps = [NodePath("../MapNode3")]
+reward_unit_scene = ExtResource("37_4st3s")
 
 [node name="MapNode3" parent="Game/WorldMapController/MapNodeController" node_paths=PackedStringArray("post_maps") instance=ExtResource("25_kc0fq")]
 position = Vector2(111, 97)
@@ -666,6 +668,7 @@ post_maps = [NodePath("../MapNode4")]
 position = Vector2(105, 110)
 linked_battle_map = ExtResource("38_wj6xv")
 post_maps = [NodePath("../MapNode5")]
+reward_unit_scene = ExtResource("40_tao0g")
 
 [node name="MapNode5" parent="Game/WorldMapController/MapNodeController" node_paths=PackedStringArray("post_maps") instance=ExtResource("25_kc0fq")]
 position = Vector2(100, 130)
@@ -854,10 +857,15 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("42_fgkta")
+texture = ExtResource("4_r4dsk")
 
 [node name="AudioHandler" type="Node" parent="."]
 script = ExtResource("47_50fdx")
+
+[node name="MusicStreanm" type="AudioStreamPlayer" parent="AudioHandler"]
+
+[node name="SoundEffectStream" type="AudioStreamPlayer" parent="AudioHandler"]
+max_polyphony = 8
 
 [connection signal="game_over" from="Game/BattleScreenController" to="Game" method="_on_battle_screen_controller_game_over"]
 [connection signal="map_ready" from="Game/BattleScreenController/SubViewportContainer/SubViewport/BattleMapController" to="Game/BattleScreenController" method="_on_battle_map_controller_map_ready"]

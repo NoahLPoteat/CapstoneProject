@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=2 format=3 uid="uid://dxaclcn7pmfk2"]
+
+[ext_resource type="Script" uid="uid://cjohsxmixoenu" path="res://src/gameplay/resources/ability_res/Abilities/self_heal.gd" id="1_pyk4c"]
+
+[resource]
+script = ExtResource("1_pyk4c")
+heal_range_low = 25
+heal_range_high = 40
+affect_self = true
+mana_cost = 30
+ability_name = "Withstand"
+ability_desc = "Bandage yourself, healing between 25 and 40."
+target_type = 0
+abi_range = 0
+metadata/_custom_type_script = "uid://bmoei356uv52o"

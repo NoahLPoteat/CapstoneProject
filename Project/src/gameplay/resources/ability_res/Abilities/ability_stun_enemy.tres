@@ -1,0 +1,12 @@
+[gd_resource type="Resource" load_steps=2 format=3 uid="uid://ckb5pnwi1mdho"]
+
+[ext_resource type="Script" uid="uid://dd3yjv65sjw2w" path="res://src/gameplay/resources/ability_res/Abilities/single_target_stun.gd" id="1_yfqrm"]
+
+[resource]
+script = ExtResource("1_yfqrm")
+affect_enemy = true
+mana_cost = 40
+ability_name = "Shield Bash"
+ability_desc = "Slam your shield into target enemy, stunning and dealing 15 damage."
+val = 15
+metadata/_custom_type_script = "uid://bmoei356uv52o"

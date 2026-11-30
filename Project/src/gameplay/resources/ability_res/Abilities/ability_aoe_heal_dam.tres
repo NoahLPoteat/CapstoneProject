@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=2 format=3 uid="uid://bdtxc6a0yaiq0"]
+
+[ext_resource type="Script" uid="uid://c8tdvg1eyu4js" path="res://src/gameplay/resources/ability_res/Abilities/aoe_heal_damage_ability.gd" id="1_4jhr3"]
+
+[resource]
+script = ExtResource("1_4jhr3")
+affect_enemy = true
+affect_ally = true
+mana_cost = 50
+ability_name = "Redemption"
+ability_desc = "Heal allies, and damage enemies, for 15 in area."
+target_type = 2
+abi_range = 3
+val = 15
+metadata/_custom_type_script = "uid://bmoei356uv52o"

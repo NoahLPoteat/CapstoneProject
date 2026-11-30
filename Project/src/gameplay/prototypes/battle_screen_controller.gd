@@ -181,9 +181,13 @@ func enemy_ai():
 	
 	#attempt to strike a unit if one in range
 	if first_enemy_in_range != null and striking_tile != Vector2i(-1000,-1000):
-		battle_map_controller.attempt_strike_unit(Vector2(-1,-1), this_enemy, striking_tile, true)
+		for i in range(this_enemy.ability_use_left):
+			battle_map_controller.attempt_strike_unit(Vector2(-1,-1), this_enemy, striking_tile, true)
+			t = randf_range(0.6, 0.8)
+			custom_timer.start(t)
+			await custom_timer.timeout
 	
-	t = randf_range(0.8, 1.2)
+	t = randf_range(1.0, 1.0)
 	custom_timer.start(t)
 	await custom_timer.timeout
 	
@@ -274,8 +278,13 @@ func turn_state_process():
 			var tiles = abi.get_tiles()
 			for t in tiles:
 				var t_off = current_unit.map_position + t
-				if t_off == current_unit.map_position:
+				if t_off == current_unit.map_position and not abi.affect_self:
 					continue
+				
+				if battle_map_controller.tile_has_unit(t_off):
+					var unit_at_tile: UnitBase = battle_map_controller.unit_from_pos[t_off]
+					if not abi.is_effectable(current_unit, unit_at_tile):
+						continue
 				
 				battle_map_controller.highlight_tile(
 					battle_map_controller.atlas_enum.ATTACKABLE, t_off, true
@@ -387,6 +396,7 @@ func next_turn(override: bool = false):
 		next_turn()
 		return
 	
+	
 	current_unit.reset_turn()
 	
 	
@@ -433,6 +443,8 @@ func init_turn_order():
 		
 		if not unit.is_ally:
 			battle_map_controller.attempt_move_unit(Vector2.ZERO, unit, unit.starting_pos, true, true)
+		else:
+			unit.chosen_ability = unit.get_abilities_array()[0]
 		#connect each units on_death signal to a function for killing them
 		unit.unit_died.connect(unit_death.bind(unit))
 		i += 1
@@ -505,6 +517,8 @@ func unload_map():
 	change_battle_state(BATTLE_PHASES.NONE)
 	battle_map_controller.unload_map()
 	battle_active = false
+	for unit: UnitBase in battle_map_controller.ally_unit_container.get_children():
+		unit.battle_reset()
 	old_tiles = []
 
 func _on_battle_map_controller_map_ready():

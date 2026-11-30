@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=2 format=3 uid="uid://u7fv10gp1ct2"]
+
+[ext_resource type="Script" uid="uid://ddvlgubmsjngp" path="res://src/gameplay/resources/ability_res/Abilities/ability_target_heal.gd" id="1_gsewk"]
+
+[resource]
+script = ExtResource("1_gsewk")
+to_heal = 35
+affect_ally = true
+mana_cost = 35
+ability_name = "Mend Wounds"
+ability_desc = "Bring down divine light to heal an ally for 35."
+target_type = 2
+abi_range = 5
+val = 15
+metadata/_custom_type_script = "uid://bmoei356uv52o"

@@ -88,7 +88,9 @@ func attempt_use_ability(tar_pos: Vector2 , user:UnitBase):
 	
 	var to_check: Vector2i = tar_pos_iso - user.map_position
 	var tc_val = abs(to_check.x) + abs(to_check.y)
-	if  tc_val > abi_r or tc_val == 0: ##INVALID STRIKE ZONE
+	if tc_val == 0 and not abi.affect_self:
+		return
+	if  tc_val > abi_r: ##INVALID STRIKE ZONE
 		return
 	
 	if not user.has_enough_mana(abi.mana_cost):
@@ -102,14 +104,17 @@ func attempt_use_ability(tar_pos: Vector2 , user:UnitBase):
 	
 	var effectee_list: Array[UnitBase] = []
 	
+	
 	for tile: Vector2i in abi.get_shape():
 		var post_offset = tar_pos_iso + tile
 		if unit_from_pos.has(post_offset):
 			effectee_list.append(unit_from_pos[post_offset])
 	
-	
 	#checks all effectees and returns a list of valid ones
 	effectee_list = abi.get_effectable(user, effectee_list)
+	
+	if len(effectee_list) == 0:
+		return
 	
 	#no units in cast range (still 'cast' anyways)
 	if len(effectee_list) == 0:

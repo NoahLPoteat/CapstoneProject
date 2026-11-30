@@ -30,3 +30,15 @@ func get_effectable(caster: UnitBase, targets: Array[UnitBase]) -> Array[UnitBas
 			out_array.append(unit)
 	
 	return out_array
+
+func is_effectable(caster: UnitBase, target: UnitBase):
+	if affect_self and caster == target:
+		return true
+	
+	var is_ally: bool = caster.is_ally == target.is_ally
+	if affect_ally and is_ally:
+		return true
+	if affect_enemy and not is_ally:
+		return true
+	
+	return false

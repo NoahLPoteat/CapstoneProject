@@ -27,7 +27,7 @@ script = ExtResource("4_dnut0")
 ability_name = "Zap(Strike)"
 ability_desc = "Single Target Strike, Range and Damage Varies per unit"
 abi_range = 6
-val = 15
+val = 20
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_dull3"]
 atlas = ExtResource("9_r6emx")
@@ -128,7 +128,7 @@ unit_name = "WizardUnit"
 unit_class = SubResource("Resource_nsbox")
 portrait_texture = SubResource("AtlasTexture_10fgp")
 is_ally = true
-starting_pos = Vector2i(9, 3)
+starting_pos = Vector2i(-100, -100)
 health = 60
 max_health = 60
 max_mana = 75

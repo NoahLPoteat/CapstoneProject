@@ -1,0 +1,149 @@
+[gd_scene load_steps=23 format=3 uid="uid://dq1hq3pvinf56"]
+
+[ext_resource type="Script" uid="uid://dh7uvryf2q04a" path="res://src/gameplay/units/unit.gd" id="1_iradf"]
+[ext_resource type="Texture2D" uid="uid://stn5bu8ghnvr" path="res://assets/art/characters/portraitDesign.png" id="2_gd3ho"]
+[ext_resource type="Script" uid="uid://b10cm1o4txpbm" path="res://src/gameplay/resources/ability_res/Strikes/str_single_corners.gd" id="3_4kp27"]
+[ext_resource type="Texture2D" uid="uid://c3t8f5k3ggg8w" path="res://assets/art/characters/CharacterDesignAtl.png" id="4_a30a7"]
+[ext_resource type="PackedScene" uid="uid://dqxytahl0deg1" path="res://src/gameplay/prototypes/particles/bloodParticle.tscn" id="5_vp1vs"]
+[ext_resource type="Texture2D" uid="uid://ddbpxaxdu1ktf" path="res://assets/art/characters/unitDeathAnim.png" id="6_wdy8k"]
+[ext_resource type="Texture2D" uid="uid://bjti2gkvkyp00" path="res://assets/art/characters/GraveStone.png" id="7_kxs02"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_68ihq"]
+atlas = ExtResource("2_gd3ho")
+region = Rect2(236, 0, 59, 59)
+
+[sub_resource type="Resource" id="Resource_i7ci2"]
+script = ExtResource("3_4kp27")
+ability_name = "Strike"
+ability_desc = "Single Target Strike, Range and Damage Varies per unit"
+abi_range = 6
+val = 20
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dull3"]
+atlas = ExtResource("6_wdy8k")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c0562"]
+atlas = ExtResource("6_wdy8k")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lwlis"]
+atlas = ExtResource("6_wdy8k")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wwt2p"]
+atlas = ExtResource("6_wdy8k")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yv1vw"]
+atlas = ExtResource("6_wdy8k")
+region = Rect2(64, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_88kmv"]
+atlas = ExtResource("6_wdy8k")
+region = Rect2(80, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hwyn6"]
+atlas = ExtResource("6_wdy8k")
+region = Rect2(96, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_abipi"]
+atlas = ExtResource("6_wdy8k")
+region = Rect2(112, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ugljh"]
+atlas = ExtResource("6_wdy8k")
+region = Rect2(128, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3q0rv"]
+atlas = ExtResource("6_wdy8k")
+region = Rect2(144, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8xpmw"]
+atlas = ExtResource("6_wdy8k")
+region = Rect2(160, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f5wwp"]
+atlas = ExtResource("6_wdy8k")
+region = Rect2(176, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_h8l8m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dull3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c0562")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lwlis")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wwt2p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yv1vw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_88kmv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hwyn6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_abipi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ugljh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3q0rv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8xpmw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f5wwp")
+}],
+"loop": false,
+"name": &"new_animation",
+"speed": 8.0
+}]
+
+[node name="Unit2" type="Node2D"]
+y_sort_enabled = true
+script = ExtResource("1_iradf")
+unit_name = "Test A 1"
+portrait_texture = SubResource("AtlasTexture_68ihq")
+starting_pos = Vector2i(10, -5)
+health = 60
+max_health = 60
+mana = 60
+mana_recovery = 10
+movement_left = 2
+strike = SubResource("Resource_i7ci2")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+y_sort_enabled = true
+texture = ExtResource("4_a30a7")
+hframes = 8
+vframes = 8
+frame = 11
+
+[node name="Node2D" parent="." instance=ExtResource("5_vp1vs")]
+y_sort_enabled = true
+amount = 20
+explosiveness = 0.8
+randomness = 0.15
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_h8l8m")
+animation = &"new_animation"
+
+[node name="GraveSprite" type="Sprite2D" parent="."]
+visible = false
+texture = ExtResource("7_kxs02")
+
+[connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]
+[connection signal="frame_changed" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_frame_changed"]

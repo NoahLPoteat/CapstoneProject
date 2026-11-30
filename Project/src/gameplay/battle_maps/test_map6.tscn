@@ -1,18 +1,41 @@
-[gd_scene load_steps=3 format=3 uid="uid://bwog2wthfwvbx"]
+[gd_scene load_steps=6 format=4 uid="uid://bwog2wthfwvbx"]
 
 [ext_resource type="Script" uid="uid://b8cfkjif4u2r0" path="res://src/gameplay/battle_maps/map.gd" id="1_5771x"]
 [ext_resource type="TileSet" uid="uid://byqahne7l5q25" path="res://assets/art/world/tilesets/custom_tile_set.tres" id="2_v015r"]
+[ext_resource type="PackedScene" uid="uid://cposavx3nlfgi" path="res://src/gameplay/units/Enemies/crossbow_king.tscn" id="3_y5n55"]
+[ext_resource type="PackedScene" uid="uid://df7gjhkmhiqkd" path="res://src/gameplay/units/Enemies/fodder_knight.tscn" id="4_hl3kb"]
+[ext_resource type="PackedScene" uid="uid://dq1hq3pvinf56" path="res://src/gameplay/units/Enemies/priest_person.tscn" id="5_pw507"]
 
 [node name="Map" type="Node2D"]
 script = ExtResource("1_5771x")
+placeable_tiles = Array[Vector2i]([Vector2i(8, 7), Vector2i(9, 7), Vector2i(10, 7), Vector2i(11, 7), Vector2i(12, 7), Vector2i(9, 6), Vector2i(10, 6), Vector2i(11, 6), Vector2i(10, 5)])
 
 [node name="MainTile" type="TileMapLayer" parent="."]
 y_sort_enabled = true
+tile_map_data = PackedByteArray("AAAIAAcAAAAAAAAAAAAJAAcAAAAAAAAAAAAKAAcAAAAAAAAAAAALAAcAAAAAAAAAAAAMAAcAAAAAAAAAAAAJAAYAAAAAAAAAAAAKAAYAAAAAAAAAAAALAAYAAAAAAAAAAAAKAAUAAAAAAAAAAAAJAAIAAAAAAAAAAAAJAAMAAAAAAAAAAAAJAAQAAAAAAAAAAAAJAAUAAAAAAAAAAAAKAP7/AAAAAAAAAAAKAP//AAAAAAAAAAAKAAAAAAAAAAAAAAAKAAEAAAAAAAAAAAAKAAIAAAAAAAAAAAAKAAMAAAAAAAAAAAAKAAQAAAAAAAAAAAAIAP7/AAAAAAAAAAAJAP7/AAAAAAAAAAALAP7/AAAAAAAAAAAMAP7/AAAAAAAAAAAIAP//AAAAAAAAAAAJAP//AAAAAAAAAAALAP//AAAAAAAAAAAMAP//AAAAAAAAAAAHAP7/AAAAAAAAAAAJAAAAAAAAAAAAAAAIAAQAAAAAAAAAAAAIAAUAAAAAAAAAAAAIAAYAAAAAAAAAAAALAAAAAAAAAAAAAAALAAEAAAAAAAAAAAALAAIAAAAAAAAAAAALAAMAAAAAAAAAAAA=")
 tile_set = ExtResource("2_v015r")
 
 [node name="TileDeco" type="TileMapLayer" parent="."]
 y_sort_enabled = true
+tile_map_data = PackedByteArray("AAAGAAMAAAAAAAAAAAAGAAQAAAAAAAAAAAAGAAUAAAAAAAAAAAAGAAYAAAAAAAAAAAAFAP3/AAAAAAAAAAAGAP7/AAABAAEAAAAHAP//AAABAAEAAAAIAAAAAAABAAEAAAAHAAEAAAABAAEAAAAHAAIAAAABAAEAAAAGAP//AAAAAAAAAAAGAAAAAAAAAAAAAAAGAAEAAAAAAAAAAAAGAAIAAAAAAAAAAAAFAP7/AAAAAAAAAAAHAAAAAAAAAAAAAAAFAP//AAAAAAAAAAAFAAAAAAAAAAAAAAAFAAEAAAAAAAAAAAAFAAIAAAAAAAAAAAAFAAMAAAAAAAAAAAAFAAQAAAAAAAAAAAAFAAUAAAAAAAAAAAAFAAYAAAAAAAAAAAAFAPz/AAAAAAAAAAAGAPz/AAAAAAAAAAAHAPz/AAAAAAAAAAAIAPz/AAAAAAAAAAAJAPz/AAAAAAAAAAAKAPz/AAAAAAAAAAALAPz/AAAAAAAAAAAFAPv/AAAAAAAAAAAGAPv/AAAAAAAAAAAHAPv/AAAAAAAAAAAIAPv/AAAAAAAAAAAJAPv/AAAAAAAAAAAKAPv/AAAAAAAAAAALAPv/AAAAAAAAAAAEAPv/AAAAAAAAAAAEAPz/AAAAAAAAAAAEAP3/AAAAAAAAAAAEAP7/AAAAAAAAAAAEAP//AAAAAAAAAAAEAAAAAAAAAAAAAAAEAAEAAAAAAAAAAAAEAAIAAAAAAAAAAAAEAAMAAAAAAAAAAAAEAAQAAAAAAAAAAAAEAAUAAAAAAAAAAAAEAAYAAAAAAAAAAAA=")
 tile_set = ExtResource("2_v015r")
 y_sort_origin = -8
 
 [node name="EnemyUnits" type="Node2D" parent="."]
+
+[node name="Unit" parent="EnemyUnits" instance=ExtResource("3_y5n55")]
+starting_pos = Vector2i(9, -2)
+health = 60
+max_health = 60
+
+[node name="Unit2" parent="EnemyUnits" instance=ExtResource("4_hl3kb")]
+position = Vector2(-23, 0)
+starting_pos = Vector2i(10, 0)
+health = 125
+max_health = 125
+
+[node name="Unit3" parent="EnemyUnits" instance=ExtResource("5_pw507")]
+position = Vector2(24, 0)
+starting_pos = Vector2i(11, -2)
+health = 50
+max_health = 50

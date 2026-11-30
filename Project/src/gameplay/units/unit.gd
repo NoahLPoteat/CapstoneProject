@@ -15,6 +15,7 @@ var cast_chance_mod: float = 1.0
 var attack_change_mode: float = 1.0
 var turn_order_pos: int = -1
 var unit_dead: bool = false
+var is_stunned: bool = false
 
 ##holds the units target position, the unit will lerp to it when moving
 var map_position: Vector2i = Vector2i(0, 0)
@@ -89,6 +90,9 @@ func res(to_hp: int):
 	show_sprite()
 	
 	health = to_hp
+
+func battle_reset():
+	pre_fight_init()
 
 func get_strike():
 	if strike != null:

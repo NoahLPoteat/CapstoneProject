@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=2 format=3 uid="uid://bbmwu3p81ahh4"]
+
+[ext_resource type="Script" uid="uid://dtkjlfr23o07u" path="res://src/gameplay/resources/ability_res/Abilities/ability_lunge.gd" id="1_2wya8"]
+
+[resource]
+script = ExtResource("1_2wya8")
+affect_enemy = true
+mana_cost = 30
+ability_name = "Lunge"
+ability_desc = "Thrust your sword forward, up to two tiles, damaging target enemy for 35."
+abi_range = 2
+val = 45
+metadata/_custom_type_script = "uid://bmoei356uv52o"

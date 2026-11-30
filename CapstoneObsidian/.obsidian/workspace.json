@@ -71,25 +71,44 @@
             "id": "0fb661154b7bbaef",
             "type": "leaf",
             "state": {
-              "type": "kanban",
+              "type": "markdown",
               "state": {
-                "file": "To-do Kanban.md",
-                "kanbanViewState": {
-                  "kanban-plugin": "board",
-                  "list-collapse": [
-                    false,
-                    false,
-                    false,
-                    false
-                  ]
-                }
+                "file": "DevNotes/Unit & Class System (Friendly & Enemy).md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-trello",
-              "title": "To-do Kanban"
+              "icon": "lucide-file",
+              "title": "Unit & Class System (Friendly & Enemy)"
+            }
+          },
+          {
+            "id": "a234d2f426621db0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "DevNotes/Unit & Class System (Friendly & Enemy).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Unit & Class System (Friendly & Enemy)"
+            }
+          },
+          {
+            "id": "3fff1768f70ba659",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.1"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.15.1"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -257,20 +276,20 @@
       "obsidian-kanban:Create new board": false
     }
   },
-  "active": "0fb661154b7bbaef",
+  "active": "3fff1768f70ba659",
   "lastOpenFiles": [
-    "General Ideas.md",
-    "Bugs & Issues.md",
-    "DevNotes/Unit & Class System (Friendly & Enemy).md",
-    "DevNotes/World Map.md",
-    "Pasted image 20260922152706.png",
-    "TempNotes for Sys2 Do something with LATER.md",
-    "To-do Kanban.md",
-    "DevNotes/Ability System.md",
     "DevNotes/Turn Based Combat.md",
     "DevNotes/Placement Phase.md",
     "DevNotes/Party System.md",
     "DevNotes/BattleMaps.md",
+    "DevNotes/Ability System.md",
+    "Bugs & Issues.md",
+    "Pasted image 20260922152706.png",
+    "TempNotes for Sys2 Do something with LATER.md",
+    "General Ideas.md",
+    "To-do Kanban.md",
+    "DevNotes/Unit & Class System (Friendly & Enemy).md",
+    "DevNotes/World Map.md",
     "BUGS & ISSUES.md",
     "Untitled.base",
     "ArtNotes",
