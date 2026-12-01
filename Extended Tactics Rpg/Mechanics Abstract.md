@@ -1,24 +1,82 @@
-Toy with a potential central tick or simulation system so in combat the world can be simulated around you at the rate of combat. Allowing enemies to move about while youre in a battle but theyre not
-This would slow the rate so after every cycle of combat the world around you simulates for one turn worth of time
-
 ### Potential design pitfalls
-If the main unit can permanently die, and the companions can be revived why wouldn't I just turtle the main unit in the back as a buff/heal and make the companions take every fight.
-Current counteraction to this is two things:
-ONE - You main unit will have a unique skill tree tied to them 
+If the main unit can permanently die, and the companions can be revived why wouldn't I just turtle the main unit in the back as a buff/heal bot and make the companions take every fight.
+counteraction ideas to this:
+Main unit could have a unique skill tree to them that grants effects that seek to make them interact with combat more such as marks or auras
 
+### Character Slots
+During the character select screen the user is prompted with 5 character slots.
+Each of these may have a unique character tied to them, and each one may be hardcore, mediumcore, or softcore (names WIP but good placeholder)
+Each character also has a unique skill tree for the main-unit only companions will not have access to.
+
+Hardcore:
+True permadeath
+If your main unit dies you lose the run
+if a non essential companion dies they are gone for good
+if an essential companion dies in combat they will survive but gain a wound
+After a second death this becomes a mortal wound (which grants a permanent debuff)
+And finally after a third death they will still be alive in lore but are no longer capable of fighting in your part
+
+Hardcore also has a 1.0X meta progression point multiplier by default
+
+Mediumcore:
+Kinda Permadeath
+You are given 3 lives and if your main unit dies / you party wipe you will lose one of those lives. Upon reaching zero you lose the run.
+If you die while having lives remaining you will respawn (along with any companions who were in the fight with you) at your last rest location.
+Along with this there is no companion permadeath similar to softcore
+
+Once you reach your final life your character gains a cosmetic buff / aura to signify their imminent death
+
+Medium core has a 0.75X meta progression point multiplier by default
+
+
+Softcore:
+No Permadeath
+If your main unit dies and you may respawn back at your last save point
+If a non essential companion dies they are out of the fight until it is over or you lose but they stay in your party
+If an essential companion dies they follow a similar pattern where they are downed for the fight
+
+Softcore has a 0.0X meta progression point multiplier,
 
 ### Death
 At base the game is meant to perma-death
 I understand from a design perspective a LOT of people do not like permadeath, and while I want to make a piece of art I will love and hope others come to it I also want to allow people who may not to be able to enjoy the game as well.
-To counteract this the game is permadeath by default, although in character creation you may choose to permanently scar your character gaining a 'brand' which is a present power system in the game. This will allow you to circumvent the process of death (although you may choose to wipe the character on death if desired) with some cons to gameplay. One is that you lose out on one of your brand slots, base characters are only allowed up to 2 which would mean you only gain one.
-Currently others are undecided, as things such as damage or loot drop penalties really need to be tested before being set.
-
-This said the permadeath is tied solely to the main unit (your character). And all companions can be brought back. This comes with some obvious design flaws that will be discussed above
+To counteract this the game is permadeath by default, but upon character creation you may choose to opt out of the permadeath aspect of the game (see above)
 
 ### Meta Progression
-Death should feel meaningful, you will lose the progress on your character but you shouldn't feel like you had wasted your time in doing so. The meta progression will follow more of a system of easing (or hardening) your time in the game while not making the user too powerful. This would include more starting weapons, upgrades that allow equipment to be passed down, increased XP gain in future runs, allowing the user to skip the quests for classes they've already obtained, new starting locations.
+Death should feel meaningful, you will lose the progress on your character but you shouldn't feel like you had wasted your time in doing so. The meta progression will follow more of a system of easing (or hardening) your time in the game while not making the user too powerful. This would include more starting weapons, allowing the user to skip the quests for classes they've already obtained, new starting locations.
 Along with this users can opt in to make their runs harder to gain a modifier for extra meta progression points.
 
+All character slot types have access to feature based meta progression
+
+Hard and Medium core slots will also have access to slot specific horizontal upgrade. Which will unlock variance and new options at different levels of the main-unit specific skill tree (not direct upgrade just new options)
+#### Earning
+Meta progression points are earned when a character dies, the amount is determined through their exploits in their life. Exact numbers are undecided, but points can be earned through maxing out a classes level, reaching milestones 
+
+
+
+### Stats
+
+There are 9 total stats
+with 6 pertaining to character growth and 3 pertaining to weapons
+
+The character are split into two categories, Body and Mind
+Body : Strength     | Stamina   | Dexterity
+Mind : Intelligence | Composure | Charisma
+
+Str and Int are the Power Stats
+Stam and Comp are the resistance / resilience stats
+Dex and Cha are finesse stats
+
+Weapon stats are split into Light Medium and Heavy
+
+Classes and their abilities will typically scale off the character stats (occasionally an ability can scale off weapon stats)
+
+While weapons and their respective abilities will scale with your weapon stats
+
+
+Stat points are granted upon character level up. Current plan is for max character level to be 20 with 10 points per level leading to about 200 total SP
+this would allow for 3 maxed stats and some change, or 2 with lots of change.
+These numbers are prone to change while looking at balancing and playtesting however.
 
 ### Classes
 Class structure follows a similar beat to FFT with a twist similar to Crystal Project
@@ -31,18 +89,34 @@ Tier 1 - Easiest to obtain, usually requiring a short simple quest with each maj
 Tier 2 - A bit more elaborate, requiring a quest chain or active exploration to obtain. In reward however these come with extra innate active abilities and passives
 Tier 3 - The most elaborate to obtain, requiring either long quest chains or esoteric multi-step puzzle/riddles to figure out. In return these classes usually have many innate abilities while also having stronger subtrees
 
-To promote build diversity and to make the early classes still useful later on, characters are limited to 4 Tier Points in their build and can change around their active classes by interacting with certain NPCs
-4 Tier points would allow for combinations such as
-A tier 3 class with a tier 1 secondary
-two tier 2 classes
-one tier 2 with two tier 1 classes
-or even four tier 1 classes
+Classes will have specified armor and weapon types
 
-This number is prone to change if play testing proves this is too unruly. 
+Each class will start at level 0, only granting you its innate skills. Classes that are much lower level than your current character level will also be granted bonus catch up xp (to help prevent grinding)
+
+Each character has two class slots. 
+An active class - Determines which weapon, and armor types they may have and the character gains all the innate skills, and their chosen skills from this class 
+
+and a sub-class - The character may gain the innate skills and chosen skills from this class
+
+At most these may only add up to being 4 tier points of classes (so you couldnt have a tier 3 and tier 2 class together as that would be 5)
+
+The subclass tier also may not exceed your main classes tier
+
+To promote build diversity and to make the early classes still useful later on, characters are able to multiclass (to a degree). Along with this units can change their chosen classes to any they have unlocked from save points.
+
+The goal with this is to ultimately allow players to mix and match the various classes to create unique builds that cover different niches.
 
 #### Class Ideas
 
- 
+Here is a list of ideas for a Tier 1 class for each stat
+
+Str - Generic fighter / warrior archetype
+Stam - Pugilist / Monk archetype
+Dex - Street rat / rogue archetype
+Int - Scholar
+Comp - Herbalist
+Cha - Jester 
+
 ### Free Roam -> Battle Grid Solver
 Define a combat radius at progenation point
 Rune a downward facing raycast loop in a sphere of that radius

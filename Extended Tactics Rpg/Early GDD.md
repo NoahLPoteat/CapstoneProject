@@ -9,7 +9,7 @@ Permadeath PvE semi open world tactics rpg. Broad build mechanics to promote lar
 # Product Design
 
 ## Game World Fiction
-A collection of various sized islands, traversed between easily via boat. Different clusters of islands will house different factions. Regions will also have different main power systems (with some overlap areas). 
+A collection of various sized islands, traversed between via boat. Different clusters of islands will house different factions. Regions will also have different main power systems (with some overlap areas). 
 
 
 ## Monetization

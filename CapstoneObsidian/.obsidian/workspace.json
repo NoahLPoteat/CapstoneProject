@@ -99,12 +99,14 @@
             "id": "3fff1768f70ba659",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
+              "type": "markdown",
               "state": {
-                "currentVersion": "1.15.1"
+                "file": "DevNotes/World Map.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.15.1"
+              "icon": "lucide-file",
+              "title": "World Map"
             }
           }
         ],
@@ -278,17 +280,17 @@
   },
   "active": "3fff1768f70ba659",
   "lastOpenFiles": [
-    "DevNotes/Turn Based Combat.md",
-    "DevNotes/Placement Phase.md",
-    "DevNotes/Party System.md",
-    "DevNotes/BattleMaps.md",
     "DevNotes/Ability System.md",
+    "DevNotes/BattleMaps.md",
+    "DevNotes/Party System.md",
+    "DevNotes/Placement Phase.md",
+    "DevNotes/Turn Based Combat.md",
+    "DevNotes/Unit & Class System (Friendly & Enemy).md",
     "Bugs & Issues.md",
     "Pasted image 20260922152706.png",
     "TempNotes for Sys2 Do something with LATER.md",
     "General Ideas.md",
     "To-do Kanban.md",
-    "DevNotes/Unit & Class System (Friendly & Enemy).md",
     "DevNotes/World Map.md",
     "BUGS & ISSUES.md",
     "Untitled.base",
