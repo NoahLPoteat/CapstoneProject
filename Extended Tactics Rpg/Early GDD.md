@@ -302,8 +302,19 @@ Summons & Temp Units
 #### High
 
 Entity / Unit System
-	Base Stats
-	Resource
+	Character Level
+	Character Stats
+	Weapon Stats
+	Resources
+	Equipables
+	Main Class
+	Sub Class
+	Inventory
+	Consumables
+	Status Effects
+
+
+Classes
 
 ### World / Content
 

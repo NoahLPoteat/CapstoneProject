@@ -12,7 +12,13 @@ Each slot shares meta progression bonuses, and unlocks.
 
 ### Death
 At base the game is meant to perma-death, Meaning you can save at any of the rest points or even arbitrarily through the menu at any point. Upon party wipe though your character along with your progress will be taken.
-As a balance metric if your main unit goes down in a fight, you may have your companions 'save' you by winning the battle. Do note though your companions do not share this boon and will be able to die permanently in battle.
+As potential balances if your main unit goes down in a fight in case instant permadeath feel bad heres Two ideas
+you may have your companions 'save' you by winning the battle. 
+
+another is you (all other units share this system) will lie on the ground for 2 turn cycles, where either you must be resurrected 
+
+
+
 I understand from a design perspective a LOT of people do not like permadeath, and while I want to make a piece of art I will love and hope others come to it I also want to allow people who may not to be able to enjoy the game as well.
 To counteract this the game is permadeath by default, but upon character creation you may choose to opt out of the permadeath aspect of the game (see [[#Meta Progression]])
 
@@ -54,8 +60,11 @@ Classes and their abilities will typically scale off the character stats (occasi
 
 While weapons and their respective abilities will scale with your weapon stats
 
+Each stat has a max value of 60
+The stats will be used as pre-requisites for things such as classes or weapons (weapons mainly scale off of their respective weapon stats but have room to scale off character stats)
+The stats will also be used by the various active (and some rare passive abilities) to scale damage, range or any other scalable statistic.
 
-Stat points are granted upon character level up. Current plan is for max character level to be 20 with 10 points per level leading to about 200 total SP
+Stat points are granted upon character level up. Current plan is for max character level to be 20 with 10 points per level leading to about 200 total SP to be split between the 9 stats
 this would allow for 3 maxed stats and some change, or 2 with lots of change.
 These numbers are prone to change while looking at balancing and playtesting however.
 
@@ -64,11 +73,17 @@ Class structure follows a similar beat to FFT with a twist similar to Crystal Pr
 You gain access to classes through doing specific quests or actions around the world when you meet their requirements.
 Classes start out at level 0, usually coming with some built in passives or actives.
 As you level the classes you gain points that can be used to fill out a small skill tree specific to the class. Max level for each class is currently undecided but I imagine a number around 10 would be good.
-These are designed with the user not being able to unlock all the nodes in mind
+These are designed with the user not being able to unlock all the nodes in mind, creating potential for multiple playstyles in one class.
+
 Each class has a tier, 1 2 or 3
 Tier 1 - Easiest to obtain, usually requiring a short simple quest with each major city having the start point for 2 or 3 of the tier 1 classes.
-Tier 2 - A bit more elaborate, requiring a quest chain or active exploration to obtain. In reward however these come with extra innate active abilities and passives
-Tier 3 - The most elaborate to obtain, requiring either long quest chains or esoteric multi-step puzzle/riddles to figure out. In return these classes usually have many innate abilities while also having stronger subtrees
+
+Tier 2 - A bit more elaborate, requiring a quest chain or active exploration to obtain. In return these provide a more complex playstyle.
+
+Tier 3 - The most elaborate to obtain, requiring either long quest chains or esoteric multi-step puzzle/riddles to figure out. In return these classes have more complex skills and combinations. 
+
+The tiers mainly denote rarity and difficulty of obtainment, a well made build using a tier one classes would be stronger than a poorly made one with tier threes. Though its 
+
 
 Classes will have specified armor and weapon types
 
