@@ -1,46 +1,20 @@
-### Potential design pitfalls
-If the main unit can permanently die, and the companions can be revived why wouldn't I just turtle the main unit in the back as a buff/heal bot and make the companions take every fight.
-counteraction ideas to this:
-Main unit could have a unique skill tree to them that grants effects that seek to make them interact with combat more such as marks or auras
+### Overall Abstract
+an isometric / 2d world to explore with permadeath tactics combat. Broad and abstract build mechanics to promote large diversity between characters and units.
+
+Explorable world with secrets to uncover and rare items to unlock.
 
 ### Character Slots
 During the character select screen the user is prompted with 5 character slots.
-Each of these may have a unique character tied to them, and each one may be hardcore, mediumcore, or softcore (names WIP but good placeholder)
-Each character also has a unique skill tree for the main-unit only companions will not have access to.
-
-Hardcore:
-True permadeath
-If your main unit dies you lose the run
-if a non essential companion dies they are gone for good
-if an essential companion dies in combat they will survive but gain a wound
-After a second death this becomes a mortal wound (which grants a permanent debuff)
-And finally after a third death they will still be alive in lore but are no longer capable of fighting in your part
-
-Hardcore also has a 1.0X meta progression point multiplier by default
-
-Mediumcore:
-Kinda Permadeath
-You are given 3 lives and if your main unit dies / you party wipe you will lose one of those lives. Upon reaching zero you lose the run.
-If you die while having lives remaining you will respawn (along with any companions who were in the fight with you) at your last rest location.
-Along with this there is no companion permadeath similar to softcore
-
-Once you reach your final life your character gains a cosmetic buff / aura to signify their imminent death
-
-Medium core has a 0.75X meta progression point multiplier by default
+Each of these may have a unique character tied to them.
+Each slot shares meta progression bonuses, and unlocks.
 
 
-Softcore:
-No Permadeath
-If your main unit dies and you may respawn back at your last save point
-If a non essential companion dies they are out of the fight until it is over or you lose but they stay in your party
-If an essential companion dies they follow a similar pattern where they are downed for the fight
-
-Softcore has a 0.0X meta progression point multiplier,
 
 ### Death
-At base the game is meant to perma-death
+At base the game is meant to perma-death, Meaning you can save at any of the rest points or even arbitrarily through the menu at any point. Upon party wipe though your character along with your progress will be taken.
+As a balance metric if your main unit goes down in a fight, you may have your companions 'save' you by winning the battle. Do note though your companions do not share this boon and will be able to die permanently in battle.
 I understand from a design perspective a LOT of people do not like permadeath, and while I want to make a piece of art I will love and hope others come to it I also want to allow people who may not to be able to enjoy the game as well.
-To counteract this the game is permadeath by default, but upon character creation you may choose to opt out of the permadeath aspect of the game (see above)
+To counteract this the game is permadeath by default, but upon character creation you may choose to opt out of the permadeath aspect of the game (see [[#Meta Progression]])
 
 ### Meta Progression
 Death should feel meaningful, you will lose the progress on your character but you shouldn't feel like you had wasted your time in doing so. The meta progression will follow more of a system of easing (or hardening) your time in the game while not making the user too powerful. This would include more starting weapons, allowing the user to skip the quests for classes they've already obtained, new starting locations.
@@ -48,9 +22,16 @@ Along with this users can opt in to make their runs harder to gain a modifier fo
 
 All character slot types have access to feature based meta progression
 
-Hard and Medium core slots will also have access to slot specific horizontal upgrade. Which will unlock variance and new options at different levels of the main-unit specific skill tree (not direct upgrade just new options)
+#### Modifiers
+I want the game to be accessible to those who may not wish to have permadeath, so in the modifiers there would be an option to permanently disable 
+
 #### Earning
-Meta progression points are earned when a character dies, the amount is determined through their exploits in their life. Exact numbers are undecided, but points can be earned through maxing out a classes level, reaching milestones 
+Meta progression points are earned when a character dies, the amount is determined through their exploits in their life. Exact numbers are undecided, but points can be earned through maxing out a classes level, reaching milestone levels such as 5 10 15 and finally 20. Being weighted towards the higher levels, each unique boss killed will also provide some.
+finally some various world based achievements will provide points such as:
+discovering each region (filling out the map)
+killing EVERY boss
+eating every food
+things of this nature etc.
 
 
 
